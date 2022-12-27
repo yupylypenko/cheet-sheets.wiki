@@ -1,6 +1,13 @@
 # Table of content
 - [General information](#general-information)
 - [Continious integration or build](#continious-integration-or-build)
+    - [Git branching strategies](#git-branching-strategies)
+        - [GitFlow GitHubFlow](#gitflow-githubflow)
+        - [Trunk-based strtegy](#trunk-based-strtegy)
+        - [Git useful aspects](#git-useful-aspects)
+    - [Pre-comits, liters, code formaters](#pre-comits-liters-code-formaters)
+    - [Code analysing and testing ](#code-analysing-and-testing)
+    - [Artifacts management](#artifacts-management)
 - [Continious integration or build](#continious-integration-or-build)
 - [Continious delivery/deployment or release](#continious-deliverydeployment-or-release)
 - [Tools](#tools)
