@@ -1,7 +1,11 @@
 # General information
 
-# Interesting resources
+GitOps is a DevOps with Git as the source of true.  
 
-# Usefull commnads
+# Tools 
+
+## CircleCI
+
+## ArgoCD
 
 # Tips & Tricks

@@ -1,7 +1,114 @@
 # General information
 
-# Interesting resources
+CI/CD is splited to Continious integration, Continious delivery/deploymnet
 
-# Usefull commnads
+# Continious integration or build
+
+## Git branching strategies
+
+### GitFlow GitHubFlow
+
+### Trunk-based strtegy
+
+### Git useful aspects
+
+## Pre-comits, liters, code formaters
+
+## Code analysing and testing 
+
+### GitHub CodeQL
+
+### SonarCube
+
+### Pytest
+
+## Artifacts management
+
+### GitHub packages
+
+The preferable way to save artifacts are GitHub packages.  
+Official [page](https://docs.github.com/en/packages/learn-github-packages/introduction-to-github-packages)  
+
+### Nexus
+
+Official [page](https://www.ibm.com/garage/method/practices/deliver/tool_nexus/)  
+
+It is a good artifactory to save packages like pypi, jar
+
+# Continious delivery/deployment or release
+
+## Versioning, release, change management log
+
+### Semantic release
+
+To automate release and change log management there is very good solution Semantic release [github](https://github.com/semantic-release/semantic-release)  
+
+## Different environments
+
+It is preferable to have several environments:
+DEV - code readianes checks, innovation testing, developers sandbox, etc.
+TEST - quality asurance environment for performing integration, UAT, performance and other tests.
+PROD - the production environment, where the application is deployed after passing all previous stagies.
+
+## Deployment strategies
+
+### At-once update 
+
+The application is redeployed instead of existing one.
+Advantages:  
+- cheap from infrastructure perspective;  
+- easy to implement;  
+Disadvantages:  
+- Service downtime window;  
+- Takes time to recover if deployment unsuccessful;  
+
+### Rolling update
+
+The default way to deploy applications on ubernetes. Aplication is deployed instance by instance.  \
+
+Advantages:  
+- No downtime window;
+- Each instance can pass livenes/readiness check before it is considered as ready;
+- Can be ensured minimum number of working instances;
+Disadvantages:  
+- The roll back can tike time;
+- The error in passing check can broke down the service;
+- The implementation needs some expertise of engineers;  
+
+### Canary update 
+
+The deployment strategy, when only part of user are shitched to the new version of applications at time.  
+For example, the users can migrate 10% per day to the new version till it reach 100% and the old version can be  
+decomissioned.  
+
+Advantages:  
+- No downtime;
+- The application readiness can be tested on small group of user first;
+- Easy to revert previos version;
+
+Disadvantages:
+- Additional costs of infrature;
+- Deployment and roll-back takes time;  
+
+### Blue/Greem(Black/Red) deployment
+
+The most popular deploymnet strategy for enterprise is Blue/Green.  
+In this case each release is created a green environment, what is a clone of existing  
+PROD environment with new version of application installed.  
+The migration is happening by switching users from Blue to Green.  
+
+Advantages:
+- No downtime;
+- Quick deployment and roll-back;
+
+Disadvantages:
+- Cost of infrastructure;
+- More complex architecture;  
+
+# Tools
+
+## GitHub actions
+
+## Jenkins
 
 # Tips & Tricks

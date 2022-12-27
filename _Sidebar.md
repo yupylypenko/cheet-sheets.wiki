@@ -17,6 +17,8 @@
 * [DevSecOps](https://github.com/yupylypenko/cheet-sheets/wiki/devsecops)
     * [Quality Gates](https://github.com/yupylypenko/cheet-sheets/wiki/quality-gates)
     * [SSL](https://github.com/yupylypenko/cheet-sheets/wiki/ssl)
+* [Documentation](https://github.com/yupylypenko/cheet-sheets/wiki/documentation)
+    * [Quality Gates](https://github.com/yupylypenko/cheet-sheets/wiki/docs-best-practices)
 * [Methodologies](https://github.com/yupylypenko/cheet-sheets/wiki/methodologies)
     * [ITIL](https://github.com/yupylypenko/cheet-sheets/wiki/itil)
     * [Agile](https://github.com/yupylypenko/cheet-sheets/wiki/agile)

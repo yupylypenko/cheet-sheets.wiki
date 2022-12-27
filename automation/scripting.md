@@ -1,7 +1,13 @@
 # General information
 
-# Interesting resources
+# Languages 
 
-# Usefull commnads
+## Bash
+
+## Python
+
+## Go
+
+## Typescript
 
 # Tips & Tricks
