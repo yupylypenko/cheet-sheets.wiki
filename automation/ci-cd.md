@@ -1,3 +1,11 @@
+# Table of content
+- [General information](#general-information)
+- [Continious integration or build](#continious-integration-or-build)
+- [Continious integration or build](#continious-integration-or-build)
+- [Continious delivery/deployment or release](#continious-deliverydeployment-or-release)
+- [Tools](#tools)
+- [Tips & Tricks](#tips--tricks)  
+
 # General information
 
 CI/CD is splited to Continious integration, Continious delivery/deploymnet
