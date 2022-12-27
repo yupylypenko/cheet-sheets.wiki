@@ -1,5 +1,5 @@
 * [Automation](https://github.com/yupylypenko/cheet-sheets/wiki/automation)
-    * [CI/CD](https://github.com/yupylypenko/cheet-sheets/wiki/ci-cd)
+    * [CI/CD](https://github.com/yupylypenko/cheet-sheets/wiki/CI-CD)
     * [GitOps](https://github.com/yupylypenko/cheet-sheets/wiki/gitops)
     * [IaC](https://github.com/yupylypenko/cheet-sheets/wiki/iac)
     * [Scripting](https://github.com/yupylypenko/cheet-sheets/wiki/scripting)
