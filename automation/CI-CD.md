@@ -27,6 +27,17 @@ CI/CD is splited to Continious integration, Continious delivery/deploymnet
 
 ### Git useful aspects
 
+Set up user  
+```
+git config user.email "app_svcgithubuser_p@marathonoil.com"
+git config user.name "mro-SvcGitHubUser"
+```  
+
+Reference tags to commits
+```
+git tag -f v1 HEAD/<commit>/<branch>
+git push origin v1 -f
+```
 ## Pre-comits, liters, code formaters
 
 ## Code analysing and testing 
@@ -123,6 +134,10 @@ Disadvantages:
 # Tools
 
 ## GitHub actions
+
+To manage many workflow use `concurency`
+To manage access from workflow use `permissions`
+To avoide duplication of code use `reusable workflows`
 
 ## Jenkins
 
