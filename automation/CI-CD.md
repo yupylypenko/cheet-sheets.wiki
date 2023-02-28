@@ -1,5 +1,6 @@
 # Table of content
 - [General information](#general-information)
+- [Best practices](#best-practices)
 - [Continious integration or build](#continious-integration-or-build)
     - [Git branching strategies](#git-branching-strategies)
         - [GitFlow GitHubFlow](#gitflow-githubflow)
@@ -16,6 +17,10 @@
 # General information
 
 CI/CD is splited to Continious integration, Continious delivery/deploymnet
+
+# Best practices
+
+https://faun.pub/best-practices-for-building-an-efficient-ci-cd-pipeline-142c515e6479  
 
 # Continious integration or build
 
