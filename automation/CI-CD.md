@@ -8,7 +8,7 @@
         - [Git useful aspects](#git-useful-aspects)
     - [Pre-comits, liters, code formaters](#pre-comits-liters-code-formaters)
     - [Code analysing and testing ](#code-analysing-and-testing)
-    - [Artifacts management](#artifacts-management)
+    - [Artifacts management](#artifacts-management)Best practices
 - [Continious integration or build](#continious-integration-or-build)
 - [Continious delivery/deployment or release](#continious-deliverydeployment-or-release)
 - [Tools](#tools)
@@ -23,6 +23,8 @@ CI/CD is splited to Continious integration, Continious delivery/deploymnet
 https://faun.pub/best-practices-for-building-an-efficient-ci-cd-pipeline-142c515e6479  
 
 # Continious integration or build
+
+## Azure DevOps
 
 ## Git branching strategies
 

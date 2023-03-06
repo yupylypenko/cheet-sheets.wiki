@@ -5,8 +5,14 @@ In this section I will keep main tools and tips of them.
 
 # Tools 
 
+## Pulumi 
 ## Terraform
+Azure Terraform extention of VS code
+Activate azure could shell 
 
 ## Terragrunt
 
-# Tips & Tricks
+Dry Terraform code
+Dry Teraform state
+
+# For DBs
