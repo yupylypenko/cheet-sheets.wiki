@@ -3,6 +3,11 @@
 # AWS
 # Azure 
 ## Ingestion 
+### Data Flows
+Mapping data flow - visualy designed
+Data Wrangling utilizes Power Query
+
+
 ### Azure data Factory
 It is a data pipeline and orchestrator.
 Core concepts:
@@ -21,7 +26,33 @@ Core concepts:
 - Linked services:
     - connections string needed to connect to data
 
+Cleansing data 
+It is analasing to clean up data:
+- Data Quality Services (DQS)
+- Clean Missing Data Module (in Azure Machine Learning)
+- Mapping data flows in Data Factory
 
+Shreding JSON
+Parsing JSON into SQL Database by T-SQL INSERT statements
+
+Encoding and decoding
+For example to UTF-8.
+We can use:
+- Copy Activity
+- Azure Function
+
+Error handling
+Continue on error:
+- transaction commit
+- output reject data
+Conditional split:
+- custom logic
+
+Normalizing and Denormalizing values
+
+Performing Data Exploratory Analysis
+Initial investigation of data
+We can use Azure Data explorer
 
 ## Store  
 ### Azure Data Lake Gen2
@@ -110,6 +141,29 @@ Data redundancy
 **RA-GZRS** - read-access geo-redundant storage
 
 ## Transformation   
+### External transformations in Azure Data Factory
+HDInsight Hive Activity
+HDInsight Pig Activity
+HDInsight MapReduce Activity
+HDInsight Streaming activity
+HDInsight Spark Activity
+ML Studio (classic) Activities
+Stored Procedure Activity
+Data Lake Analytics U-SQL Activity
+Azure Synapse Notebook Activity
+Databricks Notebook Activity
+databricks Jar Activity
+Databricks Python Activity
+Custom .NET Activity
+
+### Transact-SQL T-SQL
+It can be utilized within Azure Machine Learning using the Apply SQL Transformation module.
+
+### Azure Synapse Pipelines
+It is similat with Data Factory and built on the same technologies.
+It can monitor Spark Jobs but don't have Azure Monitoring Integration
+Mostly for analytics
+
 ### Azure Databricks  
 ETL Tool
 3 main functions:
