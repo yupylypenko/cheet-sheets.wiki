@@ -25,6 +25,74 @@ https://faun.pub/best-practices-for-building-an-efficient-ci-cd-pipeline-142c515
 # Continious integration or build
 
 ## Azure DevOps
+### Licensing 
+Basic:
+- Access to all services offerings, except Test Plans
+- First five users included for free
+
+Basic + test Plans:
+- The same as basic + test Management
+
+Stakeholder:
+- Work management
+- No source control access
+- Build and release pipelines
+- No access to test offerings
+- Read-only dashboard access
+
+Other costs:
+- Private projects:
+    - 1 concurrent CI/CD hosted jobs with 1800 minutes per month
+    - 1 concurrent CI/CD self-hosted job with unlimited minutes
+    - 2GB of storage for Azure Artifacts
+- Public projects:
+    - 10 concurent CI/CD hosted jobs with unlimited minutes included
+    - free access to boards, repositories and pipelines for anonymous users
+
+### Disabling Unused Services
+You can disable anused services in project settings: Project settings -> General -> Overview
+
+### Azure DevOps organisations
+Organisation can contain Team project and each can contain many teams.
+Work items processes:
+- Agile process
+    - Epic -> Feature -> User Story/Bug -> Task  
+- Scrum process
+    - Epic -> Feature -> PBI/Bug -> Task
+- CMMI process
+    - Epic -> Feature -> Requirements/Bugs -> Task
+- Basic process
+    - Epic -> issues -> Task
+
+### Azure Boards
+Work Items 
+They are like sticky notes on the board
+Epics and Features are used in Product Backlog
+User Stories/Bugs and Task are used in Sprints
+
+Backlog
+Can be enabled mapping to easly link Features to Epics
+
+Boards 
+To manage the progress of the Sprint
+Configure the process in Settings -> Columns
+Swimlines could be configuret for Production issues for example
+
+Sprints
+Move tasks between iterations
+
+Area path and Iteration path for grouping.
+
+Bugs
+Can be enabled if they need
+
+Work Item Queries
+Generates a custom list of items
+
+
+### Azure Repos
+### Azure Pipelines
+### Azure Artifacts
 
 ## Git branching strategies
 
