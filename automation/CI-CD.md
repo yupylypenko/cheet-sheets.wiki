@@ -91,7 +91,78 @@ Generates a custom list of items
 
 
 ### Azure Repos
+Types of source controle:
+Centralized(TFVC)(decomissioned):
+- all branches and changes are on the server
+- you only have your own latest changes
+Decentralized(Git):
+- you have all branches and changes locally as well
+
+Branching and merging strategies
+3 strategies:
+- GitHub Flow - feature branches from main and they merge back to main
+- GitFlow - main, develop and releases branches
+- Trunk based development - code is back to master several times a day and feature cannot be ready for user
+
+Pull requests
+You can add reviewers and task related to the PR.  
+
 ### Azure Pipelines
+Build vs Release
+Build creates artifacts.
+Release deployes artifacts to target environment.
+
+Agents Agent's pool
+Pipeline -> Job -> Task
+Task runs on Agent
+Agent are grouped to Agent pools.
+Agent pool can be defined in Job.
+Aget pools are per project.
+Self-hosted pool can be creted.
+
+Creating Pipelines
+Create a build stage
+
+Create Service connections
+It is Project Settings -> Pipelines -> Service connections
+
+Create release
+Add Artifact -> Add next stage
+
+Libraries
+Variable groups and secure files.
+
+Task groups
+You can group tasks from build stage to reuse them in different pipelines.
+
+Deployment Groups
+
+YAML Pipelines
+2 types:
+- Builds Only pipelien
+- Multi stage pipeline
+
+Stages -> Stage -> Jobs -> Job -> Tasks
+
+Approve Stages in YAML Pipelines
+From WebUI
+Project settings -> Service Connections -> Enable New Service Connections Experience
+After, there are approvals and checks in SC settings
+It will Apply for the whole project's pipelines
+
+From YAML
+In Jobs change `job` to `deployment` and add `environment`
+Add:
+```
+strategy:
+  runOnce:
+    deploy:
+      steps:
+      .....
+```
+In Enviroments choose your environment.
+In Settings you can add Checks and Approvals
+
 ### Azure Artifacts
 
 ## Git branching strategies
