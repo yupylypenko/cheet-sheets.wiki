@@ -163,7 +163,35 @@ strategy:
 In Enviroments choose your environment.
 In Settings you can add Checks and Approvals
 
+### Azure Test Plans
+
+Test types:
+- Unit tests
+- Integration tests
+- API tests
+- Automated UI tests
+- Manualy performed UI tests
+- Exploratory testing
+
 ### Azure Artifacts
+Feeds
+Containers for one or more files
+Packge feed can be Development, Pre-release and Release
+
+Main types of feeds:
+- NuGet
+- NPM
+- Maven
+- Python
+- Universal
+
+Package can be promouted
+
+Dashboards
+
+Traceability
+
+Extentions
 
 ## Git branching strategies
 
