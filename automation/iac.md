@@ -62,6 +62,12 @@ Add backend storage account and container to .tf file
 Azure Storage blobs are automatically locked and visible on Azure portal.  
 It is encrypted at rest.  
 
+```
+echo "$(terraform output kube_config)" > ./azurek8s
+#Delete EOT in file
+export KUBECONFIG=./azurek8s
+kubectl get nodes
+```
 
 
 
