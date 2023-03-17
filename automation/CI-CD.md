@@ -16,15 +16,38 @@
 
 # General information
 
+## Continious integration
 CI/CD is splited to Continious integration, Continious delivery/deploymnet
 
-# Best practices
+Continious integration
+
+Steps:
+  1. Make a copy of the code from source.
+  2. Cnahge or add to the code and run an automated build locally, including tests.
+  3. Push the good code to the main branch, checking for any conflicts.
+  4. Run another build and test on the CI server wich builds tha entire application from the main branch.  
+
+### Distributed builds
+A logical set of development machines that can be a part of the same pipeline with the intention of offloading resources from one machine to another, or providing a failover resource in the event a desister scenario.
+
+
+# Best practices of CI/CD
 
 https://faun.pub/best-practices-for-building-an-efficient-ci-cd-pipeline-142c515e6479  
 
-# Continious integration or build
 
 ## Azure DevOps
+Main features:
+- Azure Repos
+- Azure Pipelines
+- Azure Boards
+- Azure Test Plans
+- Azure Artifacts
+
+### Azure DevOps Servies vs. Azure DevOps Server
+Service is globaly available and managed by Microsoft.
+Server is on-prem solution with SQL backend.
+
 ### Licensing 
 Basic:
 - Access to all services offerings, except Test Plans
@@ -108,11 +131,15 @@ Pull requests
 You can add reviewers and task related to the PR.  
 
 ### Azure Pipelines
+Good practice Azure Pipelines as a Code in YAML format.  
+
 Build vs Release
 Build creates artifacts.
 Release deployes artifacts to target environment.
 
-Agents Agent's pool
+Agents and Agent pools  
+Agents will perform builds and deploymnets.  
+Can be hosted or self-hosted.  
 Pipeline -> Job -> Task
 Task runs on Agent
 Agent are grouped to Agent pools.
@@ -136,6 +163,8 @@ Task groups
 You can group tasks from build stage to reuse them in different pipelines.
 
 Deployment Groups
+Can be managed by tags.  
+The application can be deployed to specific deploymnet group(e.g. web, db, etc)
 
 YAML Pipelines
 2 types:
@@ -163,6 +192,53 @@ strategy:
 In Enviroments choose your environment.
 In Settings you can add Checks and Approvals
 
+Conditions can be used with tasks.
+
+Examples of Pipelines are [here](https://github.com/MicrosoftDocs/pipelines-javascript)  
+
+Variables
+Types:
+- Global: as `variables:` in yaml
+- Stage-Level as `deply: variables: value` in yaml
+- Job-Level as `job: job_variable1: value` in yaml  
+- Predefined variables: can be find in MS docs
+
+Variable groups  
+ADO -> Pipelines -> Library
+Add Variables group and list of variables
+If Azure Key Vault used only secret names (not values) will be mapped to the variable group.
+
+Environments  
+Collection of resources to deploy to.  
+Pipelines -> Environments
+In pipeline jobs environment can be choosen.  
+
+Service connections   
+In order to connect outside serrvices (including a Microsoft Azure subscription), you must create a service connection. You can use a service connection by calling it in the pipelien YAML.  
+
+Types of deployments  
+Azure Container Registry for Docker containers, Windows containers and Helm charts.  
+Azure Kubernetes service for containers orchestration.  
+Azure WebApp can be used for Web Applications.  
+Deploy to Azure Functions.  
+Deploy WebApp for Containers.  
+
+Build Cloud Infrastructure with Terraform  
+A template of the project can be generated [here](https://azuredevopsdemogenerator.azurewebsites.net/environment/createproject)  
+
+Build Bage to the README file
+You can add Status bage from Pipeline (can be copied as a markdown) to the readme file and see the latest build status.
+
+Security  
+Can be used Sonarcloud.  
+To implement:
+- Add Service connection to SonarCloud  
+- add variables: projectKey, projectName, organization
+- Add task Sonarcloud prepare
+- Add task SonarCloudAnalysis
+- Add task SonarCloudPublish  
+After run there is a result in SonarCloud project.  
+
 ### Azure Test Plans
 
 Test types:
@@ -173,8 +249,23 @@ Test types:
 - Manualy performed UI tests
 - Exploratory testing
 
+Test plan
+We can create a test palan for specific project and iteration.  
+It will create a test suite(logical grouping test cases) for us.  
+We can create a test case. It can be connectd to the build pipeline.  
+
+Testing tools  
+C# unit test - NUnit
+Microsoft.NET.Test.Sdk  
+
 ### Azure Artifacts
-Feeds
+Packages  
+Restore existing packages for use in future builds by providing a path to the solution file, packages.config or project.json.  
+Path to solution: **\*.sln  
+Artifacts -> Create Feed
+Connect to Feed - it can be used in Visual studio for example.  
+
+Feeds  
 Containers for one or more files
 Packge feed can be Development, Pre-release and Release
 
@@ -193,7 +284,10 @@ Traceability
 
 Extentions
 
-## Git branching strategies
+# Source Control Management
+Also called version control systems.
+
+## Branches
 
 ### GitFlow GitHubFlow
 
@@ -215,6 +309,13 @@ git push origin v1 -f
 ## Pre-comits, liters, code formaters
 
 ## Code analysing and testing 
+List of common tests:  
+- Unit test: test a specific function or method
+- Integration test: tests interopertion of multiple subsystems
+- Smoke test: most important functions test
+- Regression test: if changes made actual fix, etc
+- Acceptance test: if app performs as designed
+- System test: treats as a blackbox and check as a whole  
 
 ### GitHub CodeQL
 
@@ -223,6 +324,9 @@ git push origin v1 -f
 ### Pytest
 
 ## Artifacts management
+Once we've build our application, we can deploy an artifact. Artifacts are archives of all of the resources and compiled sources inside our project. An apllication server can run these artifacts.
+
+Settings file for artifacts.
 
 ### GitHub packages
 
@@ -236,6 +340,11 @@ Official [page](https://www.ibm.com/garage/method/practices/deliver/tool_nexus/)
 It is a good artifactory to save packages like pypi, jar
 
 # Continious delivery/deployment or release
+Continious delivery/deploymnet
+
+Continious Delivery is when you build an application in a way that the application can be released to production at any time.
+
+Continious Deployment is when every change to the application automatically gets pushed to production, which may result in many deployments per day.  
 
 ## Versioning, release, change management log
 
