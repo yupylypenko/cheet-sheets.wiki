@@ -1,6 +1,3 @@
-# General information
-
-# AWS
 # Azure 
 ## Ingestion 
 ### Data Flows
@@ -196,7 +193,8 @@ Core concepts:
     - SQL Data Warehouse
 
 ## Batch
-### 
+Batch is cheaper than Streaming, has better transformation options, and data consistency.
+
 
 ## Streaming  
 ### Azure Stream Analytics
